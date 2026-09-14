@@ -96,8 +96,9 @@ export function SheetPreview({ items, settings, onReorder }: Props) {
                 >
                   {settings.shape === "polaroid" ? (
                     <div
-                      className="size-full bg-white"
+                      className="size-full"
                       style={{
+                        background: "var(--paper)",
                         padding: `${framePct}% ${framePct}% ${framePct * 3.2}%`,
                       }}
                     >
@@ -134,10 +135,10 @@ export function SheetPreview({ items, settings, onReorder }: Props) {
             {items.length === 0 && (
               <div className="absolute inset-0 grid place-items-center px-10 text-center">
                 <div className="max-w-sm space-y-2">
-                  <p className="text-balance-tight text-lg font-medium text-neutral-700">
+                  <p className="text-balance-tight text-lg font-medium text-[var(--paper-foreground)]">
                     Pegá las fotos de tu tablero y armá tu lámina para recortar
                   </p>
-                  <p className="text-sm text-neutral-500">
+                  <p className="text-sm text-[var(--paper-muted)]">
                     Todo se acomoda solo en la hoja, listo para imprimir y tijeretear.
                   </p>
                 </div>
