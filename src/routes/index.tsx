@@ -55,7 +55,7 @@ function Home() {
     setItems((prev) => {
       const next = [...prev];
       const [moved] = next.splice(from, 1);
-      next.splice(to, 0, moved);
+      if (moved) next.splice(to, 0, moved);
       return next;
     });
   }, []);

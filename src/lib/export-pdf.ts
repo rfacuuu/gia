@@ -102,10 +102,11 @@ export async function exportSheetPdf(items: PhotoItem[], settings: SheetSettings
 
   for (let p = 0; p < pages.length; p++) {
     if (p > 0) doc.addPage([size.w, size.h], "portrait");
-    const page = pages[p];
+    const page = pages[p] ?? [];
 
     for (let i = 0; i < page.length; i++) {
       const item = page[i];
+      if (!item) continue;
       const col = i % settings.columns;
       const row = Math.floor(i / settings.columns);
       const x = m.margin + col * (m.cellW + m.gap);
