@@ -148,3 +148,4 @@ export async function exportSheetPdf(items: PhotoItem[], settings: SheetSettings
   doc.save(`lamina-${settings.format}-${Date.now()}.pdf`);
   return { pages: pages.length, failed };
 }
+

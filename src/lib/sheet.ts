@@ -113,3 +113,4 @@ export function loadImageSize(dataUrl: string): Promise<{ width: number; height:
     img.src = dataUrl;
   });
 }
+
